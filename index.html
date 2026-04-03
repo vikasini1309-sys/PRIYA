@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🎵 Music -->
+<audio id="bg-music" loop>
+  <source src="song.mp3" type="audio/mp3">
+</audio>
+
+<!-- PAGE 0 -->
+<div id="page0" class="page active">
+  <h2>Are you sure you want to open this? 👀💖</h2>
+
+  <img src="cat.jpg" class="circle-img">
+
+  <div class="buttons">
+    <button onclick="startLove()">Yes ❤️</button>
+    <button onclick="noClick()">No 🙈</button>
+  </div>
+
+  <div id="noMessage"></div>
+</div>
+
+<!-- PAGE 1 (MESSAGE) -->
+<div id="page1" class="page scroll-page1">
+  <p class="message">
+    IDK HOW TO SAY THIS BUT...<br><br>
+    Nu sorry cheppaku ani cheppina idc 
+    I'M SORRY PRIYA
+    I promise this won't happen ever again...<br><br>
+
+    Just so you know you are one of the most important person in my life and I know I mess up a lot but 
+    YOU ARE ONEOF MY CLOSEST PERSON THAT I'M SCARED TO LOSE.
+<br><br>
+     Ik neeku chaala mandhi friends unnaru but 
+    you are really close to afew and ah few lo nenu unna anukunta... and ik how much our friendship means to you and I don't wanna hurt you againn...
+    I LOVE SHOWING US TO THE WORLD!!! 
+    AND I LOVE MYSELF WITHYOUU 
+<br><br>
+    Ig neek thelso ledho but nobody's ever seen me dance nen oka 6th tarvatha nunchi I became very shy and yeah I became an introvert so eppudu I didnt feel like dancing due to alottt of insecurities
+    but YOU MADE MEE
+    I JUST LOVE THATTTT
+<br><br>
+    I've never experienced oka sister unte ela feel avuthundho but I feel like I have a sister in you and I love that feeling so muchhh
+    I do have sisters but yk not your own siblings so it's totally different
+<br><br>
+    Marii over avvatle gaa 
+
+    I've made this longg back for you ivvali ankunna but endhuko idk I didn't
+<br><br>
+    ippud kuda ivvakapothe waste chesi kudaa 
+
+    I just want you to know...
+    You mean a lot to me ❤️
+
+  </p>
+
+  <button onclick="goToPage(2)">One last thing ❤️</button>
+</div>
+
+<!-- PAGE 2 (FINAL) -->
+<div id="page2" class="page final-page">
+
+  <h1 class="final-heading">I LOVE YOU MY GURL!!! ❤️</h1>
+    <img src="your_photo.jpg" class="final-img">
+
+  <div class="final-image"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
